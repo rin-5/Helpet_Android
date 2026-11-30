@@ -1,0 +1,17 @@
+<resources>
+    <string name="app_name">Helpet_Android</string>
+    <string name="signinMsg">Sign In</string>
+    <string name="siFormUsernameHint">Username</string>
+    <string name="siFormPwdHint">Password</string>
+    <string name="siButton">Sign In</string>
+    <string name="goToSignUpMsg">Don\'t have an account yet? Sign up here!</string>
+    <string name="suFormMailHint">E-mail Address</string>
+    <string name="suFormNameHint">Full Name</string>
+    <string name="goToSignInMessage">You already have an account? Sign In here!</string>
+    <string name="signupMsg">Sign Up</string>
+    <string name="user_button">User button</string>
+    <string name="helpet_logo">Helpet Logo</string>
+    <string name="welcome_msg">Welcome to</string>
+    <string name="cd_helpet_stylized">Helpet</string>
+    <string name="home_msg">To get started, press the button on the top-right to Log In or Sign Up.\n Or instead, press the buttons on the navigation bar below to go somewhere else</string>
+</resources>
