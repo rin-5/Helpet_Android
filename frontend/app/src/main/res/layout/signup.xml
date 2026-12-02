@@ -33,7 +33,7 @@
             android:layout_height="wrap_content">
 
             <com.google.android.material.textfield.TextInputEditText
-                android:id="@+id/siFormUsername"
+                android:id="@+id/suFormUsername"
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
                 android:hint="@string/siFormUsernameHint" />
@@ -72,7 +72,7 @@
             android:layout_height="wrap_content">
 
             <com.google.android.material.textfield.TextInputEditText
-                android:id="@+id/siFormPwd"
+                android:id="@+id/suFormPwd"
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
                 android:hint="@string/siFormPwdHint" />
@@ -82,12 +82,13 @@
 
         <Button
             android:layout_marginTop="25dp"
-            android:id="@+id/button"
+            android:id="@+id/suButton"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
-            android:text="@string/siButton" />
+            android:text="@string/suButton" />
 
         <TextView
+            android:id="@+id/goToSignInTxt"
             android:layout_marginTop="16dp"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
