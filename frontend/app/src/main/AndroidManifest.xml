@@ -21,6 +21,18 @@
                 <category android:name="android.intent.category.LAUNCHER" />
             </intent-filter>
         </activity>
+        <activity
+            android:name=".ui.SignInActivity"
+            android:exported="false" />
+        <activity
+            android:name=".ui.SignUpActivity"
+            android:exported="false" />
+        <activity
+            android:name=".ui.ArticlesActivity"
+            android:exported="false"
+            android:label="@string/title_activity_articles"
+            android:theme="@style/Theme.Helpet_Android"
+            android:windowSoftInputMode="adjustResize" />
     </application>
 
 </manifest>

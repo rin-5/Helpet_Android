@@ -1,5 +1,7 @@
 package com.example.helpet_android.services
 
+import com.example.helpet_android.models.Article
+import com.example.helpet_android.models.ArticleRequest
 import com.example.helpet_android.models.AuthResponse
 import com.example.helpet_android.models.PageResponse
 import com.example.helpet_android.models.RegisterRequest
