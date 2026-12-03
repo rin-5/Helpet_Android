@@ -5,6 +5,7 @@ import android.os.Bundle
 import android.widget.ImageButton
 import androidx.activity.enableEdgeToEdge
 import androidx.appcompat.app.AppCompatActivity
+import com.example.helpet_android.ui.ArticlesActivity
 import com.example.helpet_android.ui.SignInActivity
 import com.google.android.material.bottomnavigation.BottomNavigationView
 
@@ -31,7 +32,7 @@ class MainActivity : AppCompatActivity() {
                 }
 
                 R.id.nav_articles -> {
-                    //startActivity(Intent(this, ArticlesActivity::class.java))
+                    startActivity(Intent(this, ArticlesActivity::class.java))
                     true
                 }
                 else -> false
