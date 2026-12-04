@@ -13,7 +13,7 @@ import java.net.CookieManager
 import java.net.CookiePolicy
 
 object RetrofitClient {
-    private const val BASE_URL = "http://10.0.2.2:8080"
+    private const val BASE_URL = "http://192.168.103.198:8080"
 
     private var authToken: String? = null
 
