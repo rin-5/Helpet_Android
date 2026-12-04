@@ -20,7 +20,7 @@ public class Pet {
     private String breed;
 
     @Column(name = "age", nullable = false)
-    private Byte age;
+    private int age;
 
     public Integer getId() {
         return id;
@@ -54,11 +54,11 @@ public class Pet {
         this.breed = breed;
     }
 
-    public Byte getAge() {
+    public int getAge() {
         return age;
     }
 
-    public void setAge(Byte age) {
+    public void setAge(int age) {
         this.age = age;
     }
 

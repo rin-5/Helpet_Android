@@ -30,7 +30,7 @@ CREATE TABLE `articles` (
   `text` varchar(720) NOT NULL,
   `imageUrl` varchar(100) DEFAULT NULL,
   PRIMARY KEY (`id`)
-) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_general_ci;
+) ENGINE=InnoDB AUTO_INCREMENT=5 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_bin;
 /*!40101 SET character_set_client = @saved_cs_client */;
 
 --
@@ -39,6 +39,7 @@ CREATE TABLE `articles` (
 
 LOCK TABLES `articles` WRITE;
 /*!40000 ALTER TABLE `articles` DISABLE KEYS */;
+INSERT INTO `articles` VALUES (1,'Some Author','Test Article with an Image','Cats','This is a very neat and cool article. I like cats. They\'re very cute, don\'t you think?','C:\\Users\\Jonán\\Documents\\DAD\\Helpet-Web\\Helpet_Web\\frontend\\Helpet\\public\\assets\\card_test.png'),(2,'Some Author','Test Article Without an Image','Birds','This is a very neat and cool article. I like birbs. They\'re such little bundles of joy, aren\'t they?','C:\\Users\\Jonán\\Documents\\DAD\\Helpet-Web\\Helpet_Web\\frontend\\Helpet\\public\\assets\\card_test.png'),(3,'Some Other Author','Test Article with Long Text','Dogs','This is a very cool article, you see. It\'s a long one. I like dogs. Anyhow. You know what the dog says? Woof Woof Woof Woof Woof Woof Woof Woof Woof Woof Woof Woof Woof Woof Woof Woof Woof Woof Woof Woof Woof Woof Woof Woof Woof','C:\\Users\\Jonán\\Documents\\DAD\\Helpet-Web\\Helpet_Web\\frontend\\Helpet\\public\\assets\\card_test.png');
 /*!40000 ALTER TABLE `articles` ENABLE KEYS */;
 UNLOCK TABLES;
 
@@ -171,7 +172,7 @@ CREATE TABLE `users` (
   UNIQUE KEY `username` (`username`),
   UNIQUE KEY `pwd` (`pwd`),
   UNIQUE KEY `mail` (`mail`)
-) ENGINE=InnoDB AUTO_INCREMENT=2 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_general_ci;
+) ENGINE=InnoDB AUTO_INCREMENT=4 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_general_ci;
 /*!40101 SET character_set_client = @saved_cs_client */;
 
 --
@@ -180,7 +181,7 @@ CREATE TABLE `users` (
 
 LOCK TABLES `users` WRITE;
 /*!40000 ALTER TABLE `users` DISABLE KEYS */;
-INSERT INTO `users` VALUES (1,'John Doe','testUser','$2a$10$GT6NLa/zRVoUlo48IcOr1ebvFs2n3KfyoLXkJaUpnqYu6ACkon6Ki','testmail@test.com');
+INSERT INTO `users` VALUES (1,'John Doe','testUser','$2a$10$GT6NLa/zRVoUlo48IcOr1ebvFs2n3KfyoLXkJaUpnqYu6ACkon6Ki','testmail@test.com'),(2,'John Doe','testUser2','$2a$10$Xs8je7Ofrwy/GVxgJyg5m.1fOX67qOiS4UFZfxyupmDY.ira4nsWe','testmail2@test.com'),(3,'Jane Doe','testUser3','$2a$10$.ivc5BORWJLhg3nLshAcu.XzfNj5RJ7MiM8W48HsA9rSrxA1A9bUO','testuser3@mail.com');
 /*!40000 ALTER TABLE `users` ENABLE KEYS */;
 UNLOCK TABLES;
 /*!40103 SET TIME_ZONE=@OLD_TIME_ZONE */;
@@ -193,4 +194,4 @@ UNLOCK TABLES;
 /*!40101 SET COLLATION_CONNECTION=@OLD_COLLATION_CONNECTION */;
 /*!40111 SET SQL_NOTES=@OLD_SQL_NOTES */;
 
--- Dump completed on 2026-11-16 16:49:17
+-- Dump completed on 2026-12-03 20:43:04

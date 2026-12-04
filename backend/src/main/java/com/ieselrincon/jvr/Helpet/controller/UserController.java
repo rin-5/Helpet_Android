@@ -55,8 +55,9 @@ public class UserController {
 
         ResponseCookie cookie = ResponseCookie.from("AUTH_TOKEN", token)
                 .httpOnly(true)
-                .secure(true)
-                .sameSite("Strict")
+                .secure(false)
+                .path("/")
+                .sameSite("Lax")
                 .maxAge(Duration.of(1, ChronoUnit.DAYS).toSeconds())
                 .build();
         response.addHeader(HttpHeaders.SET_COOKIE, cookie.toString());
