@@ -5,5 +5,5 @@ data class ArticleRequest(
     val author: String,
     val category: ArticleCategory,
     val text: String,
-    val imageUrl: String? = null
+    val imageUrl: String = ""
 )

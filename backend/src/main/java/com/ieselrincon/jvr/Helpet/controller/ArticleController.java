@@ -19,7 +19,7 @@ public class ArticleController {
 
 
     @GetMapping
-    public Page<Article> getAircraft(
+    public Page<Article> getArticle(
             @RequestParam(required = false) String searchTerm,
             @RequestParam(defaultValue = "0") int page,
             @RequestParam(defaultValue = "20") int size) {
@@ -31,7 +31,7 @@ public class ArticleController {
 
 
     @GetMapping("/{id}")
-    ResponseEntity<Article> getAircraftById(@PathVariable Long id){
+    ResponseEntity<Article> getArticleById(@PathVariable Long id){
         Article aircraft = articleService.getArticleById(id);
         return ResponseEntity.ok(aircraft);
     }
@@ -39,7 +39,7 @@ public class ArticleController {
 
 
     @PostMapping
-    ResponseEntity<Article> createAircraft(
+    ResponseEntity<Article> createArticle(
             @Valid @RequestBody ArticleDto.articlePayload payload){
         Article savedAircraft = articleService.createArticle(payload);
 

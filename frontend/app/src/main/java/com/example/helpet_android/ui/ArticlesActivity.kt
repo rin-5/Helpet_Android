@@ -406,7 +406,7 @@ fun ArticleFormDialog(
                             author = author.trim(),
                             category = category,
                             text = text.trim(),
-                            imageUrl = imageUrl.trim().takeIf { it.isNotEmpty() }
+                            imageUrl = imageUrl.trim()
                         )
                     )
                 }
