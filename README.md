@@ -43,7 +43,7 @@ If all goes well, you should have the HelpetApplication running.
 
 ### Step 3: Running the Android App on Android Studio
 Before you continue with this step, make sure that you installed an Android emulator within the Studio. 
-(Instructions on how to install and screencaps of the icons)
+![Android Studio Interface with the Add emulator button marked](./assets/sc1.png)
 Open up Android Studio and open a new project from a folder.
 You'll need to select the \frontend folder, and wait a while until Android Studio loads everything correctly and builds the Gradle configuration.
 After that is done, you'll need to do a few configs before you can run the app.
