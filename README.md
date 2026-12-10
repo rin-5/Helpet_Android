@@ -55,7 +55,7 @@ ipconfig
 ```
 Search for your Wi-Fi Adapter in the output, and right there, search for the IPv4 address and copy it.
 
-Now that you have your IP address copied, head back into Android Studio and click on (check route to Retrofit.kt).
-Within that file, there's a parameter called (name). You'll need to replace its value with your own IP and save it with Control+S.
+Now that you have your IP address copied, head back into Android Studio and click on ``\network\Retrofit.kt``.
+Within that file, there's a parameter called **BASE_URL**. You'll need to replace its value with your own IP and save it with Control+S.
 
 After that, press the green "play" button to run the application, and wait a bit until it launches.
